@@ -99,13 +99,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-11-23T18:00:54+00:00",
-   "text": "Iowa is a very special place to me, a place that I won, by substantial margins, in all thr",
-   "topics": [
-    "Геополитика / война"
-   ]
-  },
-  {
    "t": "2026-11-24T17:08:51+00:00",
    "text": "I am proud to announce that the FIFA Women's World Cup 2031 will take place in the United ",
    "topics": [
@@ -173,10 +166,17 @@
    "topics": [
     "Нефть / энергетика"
    ]
+  },
+  {
+   "t": "2026-11-29T21:18:38+00:00",
+   "text": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar.  The blo",
+   "topics": [
+    "Санкции",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117553650492622207",
   "117553680973466314",
   "117553803718572465",
   "117554198887656582",
@@ -475,6 +475,7 @@
   "117694939618513531",
   "117695614932536229",
   "117695616171059915",
-  "117700895991045318"
+  "117700895991045318",
+  "117701811795631185"
  ]
 }
