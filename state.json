@@ -99,15 +99,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-11-26T05:47:03+00:00",
-   "text": "David E. Sanger, the mediocre reporter for the Failing New York Times, didn’t mention in h",
-   "topics": [
-    "Ближний Восток",
-    "Фондовый рынок",
-    "Страны-партнёры"
-   ]
-  },
-  {
    "t": "2026-11-26T12:38:16+00:00",
    "text": "“U.S. Q3 GDP just got revised UP to a massive +4.3% — shattering expert predictions and ne",
    "topics": [
@@ -176,10 +167,16 @@
    "topics": [
     "Нефть / энергетика"
    ]
+  },
+  {
+   "t": "2026-12-01T23:17:07+00:00",
+   "text": "Congratulations to both Republicans and Democrats for your Great Wisdom in passing the ver",
+   "topics": [
+    "Экономика"
+   ]
   }
  ],
  "truth_seen": [
-  "117556328694376584",
   "117556376518256698",
   "117559258818754450",
   "117559346773956882",
@@ -478,6 +475,7 @@
   "117712389382686861",
   "117712391683628483",
   "117712392870528547",
-  "117713111977092816"
+  "117713111977092816",
+  "117713602284926155"
  ]
 }
