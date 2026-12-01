@@ -99,13 +99,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-11-25T17:14:26+00:00",
-   "text": "Stocks are down sharply because of the November Third Election results. I wasn’t on the Ba",
-   "topics": [
-    "Фондовый рынок"
-   ]
-  },
-  {
    "t": "2026-11-26T05:47:03+00:00",
    "text": "David E. Sanger, the mediocre reporter for the Failing New York Times, didn’t mention in h",
    "topics": [
@@ -176,10 +169,16 @@
     "Ближний Восток",
     "Экономика"
    ]
+  },
+  {
+   "t": "2026-12-01T21:12:25+00:00",
+   "text": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughou",
+   "topics": [
+    "Нефть / энергетика"
+   ]
   }
  ],
  "truth_seen": [
-  "117556320287218255",
   "117556328694376584",
   "117556376518256698",
   "117559258818754450",
@@ -478,6 +477,7 @@
   "117707589529384323",
   "117712389382686861",
   "117712391683628483",
-  "117712392870528547"
+  "117712392870528547",
+  "117713111977092816"
  ]
 }
