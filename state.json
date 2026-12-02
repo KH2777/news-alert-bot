@@ -101,13 +101,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-11-26T12:38:16+00:00",
-   "text": "“U.S. Q3 GDP just got revised UP to a massive +4.3% — shattering expert predictions and ne",
-   "topics": [
-    "Экономика"
-   ]
-  },
-  {
    "t": "2026-11-26T14:19:11+00:00",
    "text": "A JOINT STATEMENT MADE BY PRESIDENT DONALD J. TRUMP AND SECRETARY GENERAL OF NATO, MARK RU",
    "topics": [
@@ -176,10 +169,18 @@
    "topics": [
     "Экономика"
    ]
+  },
+  {
+   "t": "2026-12-02T04:51:07+00:00",
+   "text": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Fac",
+   "topics": [
+    "Тарифы / торговля",
+    "Геополитика / война",
+    "Экономика"
+   ]
   }
  ],
  "truth_seen": [
-  "117556376518256698",
   "117559258818754450",
   "117559346773956882",
   "117560785494219046",
@@ -478,6 +479,7 @@
   "117712391683628483",
   "117712392870528547",
   "117713111977092816",
-  "117713602284926155"
+  "117713602284926155",
+  "117714915643228448"
  ]
 }
