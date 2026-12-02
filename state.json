@@ -102,15 +102,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-11-26T14:19:11+00:00",
-   "text": "A JOINT STATEMENT MADE BY PRESIDENT DONALD J. TRUMP AND SECRETARY GENERAL OF NATO, MARK RU",
-   "topics": [
-    "Геополитика / война",
-    "Россия / Украина",
-    "Ближний Восток"
-   ]
-  },
-  {
    "t": "2026-11-26T14:24:01+00:00",
    "text": "It was just revealed that the REAL Numbers on the Economy, published before the Election, ",
    "topics": [
@@ -179,10 +170,18 @@
     "Геополитика / война",
     "Экономика"
    ]
+  },
+  {
+   "t": "2026-12-02T19:34:14+00:00",
+   "text": "China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A reco",
+   "topics": [
+    "Китай",
+    "Геополитика / война",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117559346773956882",
   "117560785494219046",
   "117563218876256792",
   "117564043402069442",
@@ -481,6 +480,7 @@
   "117713111977092816",
   "117713602284926155",
   "117714915643228448",
-  "117717429641526072"
+  "117717429641526072",
+  "117718388201619979"
  ]
 }
