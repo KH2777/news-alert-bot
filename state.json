@@ -103,15 +103,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-11-26T14:53:57+00:00",
-   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117683175541431490During my con",
-   "topics": [
-    "Китай",
-    "Геополитика / война",
-    "Россия / Украина"
-   ]
-  },
-  {
    "t": "2026-11-26T15:45:00+00:00",
    "text": "HAPPY THANKSGIVING TO ALL AMERICAN PATRIOTS WHO HAVE WORKED SO HARD TO MAKE OUR COUNTRY GR",
    "topics": [
@@ -180,10 +171,18 @@
    "topics": [
     "Ближний Восток"
    ]
+  },
+  {
+   "t": "2026-12-03T13:08:43+00:00",
+   "text": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegs",
+   "topics": [
+    "Геополитика / война",
+    "Ближний Восток",
+    "Страны-партнёры"
+   ]
   }
  ],
  "truth_seen": [
-  "117564115835486203",
   "117566389105992268",
   "117566560747501657",
   "117566606657912243",
@@ -482,6 +481,7 @@
   "117718388201619979",
   "117719157292066823",
   "117719512711697655",
-  "117722448781336010"
+  "117722448781336010",
+  "117722534629698996"
  ]
 }
