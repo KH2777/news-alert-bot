@@ -103,13 +103,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-11-26T14:24:01+00:00",
-   "text": "It was just revealed that the REAL Numbers on the Economy, published before the Election, ",
-   "topics": [
-    "Экономика"
-   ]
-  },
-  {
    "t": "2026-11-26T14:53:57+00:00",
    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117683175541431490During my con",
    "topics": [
@@ -180,10 +173,16 @@
     "Геополитика / война",
     "Доллар / долг / бюджет"
    ]
+  },
+  {
+   "t": "2026-12-03T12:46:53+00:00",
+   "text": "The Nobel Prize “Head” Has Just Been Ousted by Norway’s Lawmakers & Politicians, proving c",
+   "topics": [
+    "Ближний Восток"
+   ]
   }
  ],
  "truth_seen": [
-  "117564043402069442",
   "117564115835486203",
   "117566389105992268",
   "117566560747501657",
@@ -482,6 +481,7 @@
   "117717429641526072",
   "117718388201619979",
   "117719157292066823",
-  "117719512711697655"
+  "117719512711697655",
+  "117722448781336010"
  ]
 }
