@@ -122,13 +122,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-01T21:12:25+00:00",
-   "text": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughou",
-   "topics": [
-    "Нефть / энергетика"
-   ]
-  },
-  {
    "t": "2026-12-01T23:17:07+00:00",
    "text": "Congratulations to both Republicans and Democrats for your Great Wisdom in passing the ver",
    "topics": [
@@ -201,10 +194,16 @@
     "Фондовый рынок",
     "Доллар / долг / бюджет"
    ]
+  },
+  {
+   "t": "2026-12-04T18:41:19+00:00",
+   "text": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous ",
+   "topics": [
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117576894858031741",
   "117576912671985823",
   "117576962903788046",
   "117576963589452045",
@@ -503,6 +502,7 @@
   "117727822070978218",
   "117727822354142681",
   "117729446464084522",
-  "117729453709730733"
+  "117729453709730733",
+  "117729504743355303"
  ]
 }
