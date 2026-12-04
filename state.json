@@ -101,14 +101,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-11-29T21:18:38+00:00",
-   "text": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar.  The blo",
-   "topics": [
-    "Санкции",
-    "Доллар / долг / бюджет"
-   ]
-  },
-  {
    "t": "2026-11-30T15:15:22+00:00",
    "text": "A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade: wsj.com/world/middle",
    "topics": [
@@ -180,10 +172,17 @@
    "topics": [
     "Геополитика / война"
    ]
+  },
+  {
+   "t": "2026-12-03T23:58:04+00:00",
+   "text": "The Ballroom that is being built at the White House is a contribution to the United States",
+   "topics": [
+    "Китай",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117569336938341217",
   "117569389226840480",
   "117570819049322754",
   "117570835652141710",
@@ -482,6 +481,7 @@
   "117722534629698996",
   "117723302346950955",
   "117723816229184111",
-  "117724883736686390"
+  "117724883736686390",
+  "117725087987048250"
  ]
 }
