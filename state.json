@@ -122,15 +122,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-11-30T15:15:22+00:00",
-   "text": "A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade: wsj.com/world/middle",
-   "topics": [
-    "Геополитика / война",
-    "Ближний Восток",
-    "Экономика"
-   ]
-  },
-  {
    "t": "2026-12-01T21:12:25+00:00",
    "text": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughou",
    "topics": [
@@ -201,11 +192,18 @@
     "Китай",
     "Доллар / долг / бюджет"
    ]
+  },
+  {
+   "t": "2026-12-04T18:26:30+00:00",
+   "text": "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. Thi",
+   "topics": [
+    "Китай",
+    "Фондовый рынок",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117576661120815885",
-  "117576893933424183",
   "117576894858031741",
   "117576912671985823",
   "117576962903788046",
@@ -503,6 +501,8 @@
   "117727820817813779",
   "117727821553968595",
   "117727822070978218",
-  "117727822354142681"
+  "117727822354142681",
+  "117729446464084522",
+  "117729453709730733"
  ]
 }
