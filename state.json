@@ -118,13 +118,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-01T23:17:07+00:00",
-   "text": "Congratulations to both Republicans and Democrats for your Great Wisdom in passing the ver",
-   "topics": [
-    "Экономика"
-   ]
-  },
-  {
    "t": "2026-12-02T04:51:07+00:00",
    "text": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Fac",
    "topics": [
@@ -197,10 +190,17 @@
    "topics": [
     "Доллар / долг / бюджет"
    ]
+  },
+  {
+   "t": "2026-12-05T04:16:43+00:00",
+   "text": "I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to",
+   "topics": [
+    "Доллар / долг / бюджет",
+    "Указы / заявления"
+   ]
   }
  ],
  "truth_seen": [
-  "117577342421100025",
   "117577346685295339",
   "117577350046122946",
   "117577355679832817",
@@ -499,6 +499,7 @@
   "117729724166609233",
   "117729725990745132",
   "117731380684105690",
-  "117731648885154683"
+  "117731648885154683",
+  "117731767306603958"
  ]
 }
