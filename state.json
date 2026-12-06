@@ -110,15 +110,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-02T19:34:14+00:00",
-   "text": "China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A reco",
-   "topics": [
-    "Китай",
-    "Геополитика / война",
-    "Доллар / долг / бюджет"
-   ]
-  },
-  {
    "t": "2026-12-03T12:46:53+00:00",
    "text": "The Nobel Prize “Head” Has Just Been Ousted by Norway’s Lawmakers & Politicians, proving c",
    "topics": [
@@ -188,10 +179,18 @@
    "topics": [
     "Геополитика / война"
    ]
+  },
+  {
+   "t": "2026-12-06T15:15:03+00:00",
+   "text": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHE",
+   "topics": [
+    "ФРС / ставки",
+    "Фондовый рынок",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117592174307441518",
   "117592400791406646",
   "117592675594263904",
   "117593176457954743",
@@ -490,6 +489,7 @@
   "117739737207757937",
   "117739738014092198",
   "117739743447731605",
-  "117739745147331393"
+  "117739745147331393",
+  "117740018274005457"
  ]
 }
