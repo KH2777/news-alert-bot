@@ -111,15 +111,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-03T13:08:43+00:00",
-   "text": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegs",
-   "topics": [
-    "Геополитика / война",
-    "Ближний Восток",
-    "Страны-партнёры"
-   ]
-  },
-  {
    "t": "2026-12-03T16:23:58+00:00",
    "text": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and ",
    "topics": [
@@ -189,10 +180,16 @@
    "topics": [
     "Геополитика / война"
    ]
+  },
+  {
+   "t": "2026-12-06T21:27:28+00:00",
+   "text": "Iran’s Top Security Official Warns of Dire Economic Crisis:\nnytimes.com/2026/10/04/world/m",
+   "topics": [
+    "Ближний Восток"
+   ]
   }
  ],
  "truth_seen": [
-  "117603082123932016",
   "117603230815300802",
   "117603372250841698",
   "117603494411017954",
@@ -491,6 +488,7 @@
   "117741134045573685",
   "117741134824275348",
   "117741136572533672",
-  "117741138564623591"
+  "117741138564623591",
+  "117741482683789719"
  ]
 }
