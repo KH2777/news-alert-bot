@@ -111,13 +111,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-03T12:46:53+00:00",
-   "text": "The Nobel Prize “Head” Has Just Been Ousted by Norway’s Lawmakers & Politicians, proving c",
-   "topics": [
-    "Ближний Восток"
-   ]
-  },
-  {
    "t": "2026-12-03T13:08:43+00:00",
    "text": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegs",
    "topics": [
@@ -189,10 +182,16 @@
     "Фондовый рынок",
     "Доллар / долг / бюджет"
    ]
+  },
+  {
+   "t": "2026-12-06T18:04:02+00:00",
+   "text": "As we remember the December 6, 2019 terrorist attack at NAS Pensacola, where three brave U",
+   "topics": [
+    "Геополитика / война"
+   ]
   }
  ],
  "truth_seen": [
-  "117596377951333382",
   "117596464128874330",
   "117599094721777820",
   "117599095536168590",
@@ -491,6 +490,7 @@
   "117740519025132403",
   "117740519758958313",
   "117740520777649761",
-  "117740521380307545"
+  "117740521380307545",
+  "117740682748808698"
  ]
 }
