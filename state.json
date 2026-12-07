@@ -113,15 +113,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-03T16:23:58+00:00",
-   "text": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and ",
-   "topics": [
-    "Китай",
-    "Геополитика / война",
-    "Фондовый рынок"
-   ]
-  },
-  {
    "t": "2026-12-03T23:06:08+00:00",
    "text": "The first “80 Star Letter” in U.S. History (Twenty 4 Star Generals/Admirals). Every Leader",
    "topics": [
@@ -189,10 +180,16 @@
    "topics": [
     "Ближний Восток"
    ]
+  },
+  {
+   "t": "2026-12-07T01:50:49+00:00",
+   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117742511828851594The columns a",
+   "topics": [
+    "Геополитика / война"
+   ]
   }
  ],
  "truth_seen": [
-  "117606070721302149",
   "117606259365899322",
   "117608870505558230",
   "117609500488513990",
@@ -491,6 +488,7 @@
   "117742103945835454",
   "117742354551051441",
   "117742354982016285",
-  "117742511828851594"
+  "117742511828851594",
+  "117742518256650983"
  ]
 }
