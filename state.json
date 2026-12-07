@@ -116,13 +116,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-03T23:06:08+00:00",
-   "text": "The first “80 Star Letter” in U.S. History (Twenty 4 Star Generals/Admirals). Every Leader",
-   "topics": [
-    "Геополитика / война"
-   ]
-  },
-  {
    "t": "2026-12-03T23:58:04+00:00",
    "text": "The Ballroom that is being built at the White House is a contribution to the United States",
    "topics": [
@@ -190,12 +183,18 @@
    "topics": [
     "Геополитика / война"
    ]
+  },
+  {
+   "t": "2026-12-07T04:28:12+00:00",
+   "text": "RT @realDonaldTrumpU.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! ",
+   "topics": [
+    "ФРС / ставки",
+    "Фондовый рынок",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117615368066065400",
-  "117616010798312169",
-  "117616014481394036",
   "117616020655749477",
   "117616438954064087",
   "117616443567078665",
@@ -492,6 +491,9 @@
   "117742651239748736",
   "117742698372771293",
   "117742941484219457",
-  "117743112780291150"
+  "117743112780291150",
+  "117743137110228804",
+  "117743139975417941",
+  "117743140535422555"
  ]
 }
