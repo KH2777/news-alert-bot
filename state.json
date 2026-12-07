@@ -116,14 +116,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-03T23:58:04+00:00",
-   "text": "The Ballroom that is being built at the White House is a contribution to the United States",
-   "topics": [
-    "Китай",
-    "Доллар / долг / бюджет"
-   ]
-  },
-  {
    "t": "2026-12-04T18:26:30+00:00",
    "text": "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. Thi",
    "topics": [
@@ -192,11 +184,17 @@
     "Фондовый рынок",
     "Доллар / долг / бюджет"
    ]
+  },
+  {
+   "t": "2026-12-07T04:30:11+00:00",
+   "text": "RT @realDonaldTrumpI am pleased to announce that Michael Waltz, our distinguished United S",
+   "topics": [
+    "Доллар / долг / бюджет",
+    "Указы / заявления"
+   ]
   }
  ],
  "truth_seen": [
-  "117616020655749477",
-  "117616438954064087",
   "117616443567078665",
   "117616446948354692",
   "117616450635385186",
@@ -494,6 +492,8 @@
   "117743112780291150",
   "117743137110228804",
   "117743139975417941",
-  "117743140535422555"
+  "117743140535422555",
+  "117743144889210074",
+  "117743161289998866"
  ]
 }
