@@ -112,13 +112,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-04T18:41:19+00:00",
-   "text": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous ",
-   "topics": [
-    "Доллар / долг / бюджет"
-   ]
-  },
-  {
    "t": "2026-12-05T04:16:43+00:00",
    "text": "I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to",
    "topics": [
@@ -186,10 +179,17 @@
    "topics": [
     "Геополитика / война"
    ]
+  },
+  {
+   "t": "2026-12-07T18:23:03+00:00",
+   "text": "If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe ",
+   "topics": [
+    "Россия / Украина",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117616455572752619",
   "117616471014747868",
   "117617041335738125",
   "117617708553644602",
@@ -488,6 +488,7 @@
   "117743166096366678",
   "117743177016321593",
   "117743183635170489",
-  "117746341996913644"
+  "117746341996913644",
+  "117746419851110130"
  ]
 }
