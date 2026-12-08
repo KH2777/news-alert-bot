@@ -117,13 +117,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-06T18:04:02+00:00",
-   "text": "As we remember the December 6, 2019 terrorist attack at NAS Pensacola, where three brave U",
-   "topics": [
-    "Геополитика / война"
-   ]
-  },
-  {
    "t": "2026-12-06T21:27:28+00:00",
    "text": "Iran’s Top Security Official Warns of Dire Economic Crisis:\nnytimes.com/2026/10/04/world/m",
    "topics": [
@@ -190,10 +183,17 @@
    "topics": [
     "Отрасли"
    ]
+  },
+  {
+   "t": "2026-12-08T12:04:58+00:00",
+   "text": "The Ballroom that is being built at the White House is a contribution to the United States",
+   "topics": [
+    "Китай",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117621327546745159",
   "117622076975145007",
   "117623567982116164",
   "117623612801930113",
@@ -492,6 +492,7 @@
   "117750483210364061",
   "117750500509776297",
   "117750591710400921",
-  "117750593870113515"
+  "117750593870113515",
+  "117750595489259961"
  ]
 }
