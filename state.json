@@ -118,13 +118,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-05T20:53:21+00:00",
-   "text": "Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous",
-   "topics": [
-    "Геополитика / война"
-   ]
-  },
-  {
    "t": "2026-12-06T15:15:03+00:00",
    "text": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHE",
    "topics": [
@@ -193,10 +186,16 @@
     "Геополитика / война",
     "Россия / Украина"
    ]
+  },
+  {
+   "t": "2026-12-08T10:51:37+00:00",
+   "text": "Obama huddled with top aides over ‘Crossfire Hurricane’ effort to tie Trump to Russia: was",
+   "topics": [
+    "Россия / Украина"
+   ]
   }
  ],
  "truth_seen": [
-  "117617041335738125",
   "117617708553644602",
   "117617925898523147",
   "117618181388403813",
@@ -495,6 +494,7 @@
   "117743183635170489",
   "117746341996913644",
   "117746419851110130",
-  "117746495643766092"
+  "117746495643766092",
+  "117750307054553210"
  ]
 }
