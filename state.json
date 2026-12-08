@@ -118,13 +118,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-06T21:27:28+00:00",
-   "text": "Iran’s Top Security Official Warns of Dire Economic Crisis:\nnytimes.com/2026/10/04/world/m",
-   "topics": [
-    "Ближний Восток"
-   ]
-  },
-  {
    "t": "2026-12-07T01:50:49+00:00",
    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117742511828851594The columns a",
    "topics": [
@@ -192,10 +185,16 @@
     "Китай",
     "Доллар / долг / бюджет"
    ]
+  },
+  {
+   "t": "2026-12-08T20:07:33+00:00",
+   "text": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous re",
+   "topics": [
+    "Геополитика / война"
+   ]
   }
  ],
  "truth_seen": [
-  "117623612801930113",
   "117623614337560938",
   "117623615345379583",
   "117623617958352976",
@@ -494,6 +493,7 @@
   "117750593870113515",
   "117750595489259961",
   "117752168005112506",
-  "117752168457844108"
+  "117752168457844108",
+  "117752493091325753"
  ]
 }
