@@ -118,13 +118,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-07T01:50:49+00:00",
-   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117742511828851594The columns a",
-   "topics": [
-    "Геополитика / война"
-   ]
-  },
-  {
    "t": "2026-12-07T04:28:12+00:00",
    "text": "RT @realDonaldTrumpU.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! ",
    "topics": [
@@ -192,10 +185,18 @@
    "topics": [
     "Геополитика / война"
    ]
+  },
+  {
+   "t": "2026-12-09T00:26:15+00:00",
+   "text": "To Members of the Federal Reserve Board:\nThese Numbers are not sustainable for the United ",
+   "topics": [
+    "ФРС / ставки",
+    "Доллар / долг / бюджет",
+    "Экономика"
+   ]
   }
  ],
  "truth_seen": [
-  "117623614337560938",
   "117623615345379583",
   "117623617958352976",
   "117623640519503406",
@@ -494,6 +495,7 @@
   "117750595489259961",
   "117752168005112506",
   "117752168457844108",
-  "117752493091325753"
+  "117752493091325753",
+  "117753510317091760"
  ]
 }
