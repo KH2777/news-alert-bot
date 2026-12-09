@@ -119,23 +119,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-07T04:28:12+00:00",
-   "text": "RT @realDonaldTrumpU.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! ",
-   "topics": [
-    "ФРС / ставки",
-    "Фондовый рынок",
-    "Доллар / долг / бюджет"
-   ]
-  },
-  {
-   "t": "2026-12-07T04:30:11+00:00",
-   "text": "RT @realDonaldTrumpI am pleased to announce that Michael Waltz, our distinguished United S",
-   "topics": [
-    "Доллар / долг / бюджет",
-    "Указы / заявления"
-   ]
-  },
-  {
    "t": "2026-12-07T18:03:15+00:00",
    "text": "Today marks 85 years since the vicious attack on Pearl Harbor. We honor all of those who l",
    "topics": [
@@ -195,11 +178,25 @@
     "Доллар / долг / бюджет",
     "Экономика"
    ]
+  },
+  {
+   "t": "2026-12-09T13:45:46+00:00",
+   "text": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent th",
+   "topics": [
+    "Геополитика / война",
+    "Экономика"
+   ]
+  },
+  {
+   "t": "2026-12-09T13:47:10+00:00",
+   "text": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to rep",
+   "topics": [
+    "Геополитика / война",
+    "Экономика"
+   ]
   }
  ],
  "truth_seen": [
-  "117623640519503406",
-  "117623641217339970",
   "117625791706744860",
   "117625792377654324",
   "117626544494395657",
@@ -497,6 +494,8 @@
   "117752493091325753",
   "117753510317091760",
   "117753592484305980",
-  "117753598890885362"
+  "117753598890885362",
+  "117756654138058377",
+  "117756659671648986"
  ]
 }
