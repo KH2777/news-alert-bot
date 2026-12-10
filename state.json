@@ -132,14 +132,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-07T18:23:03+00:00",
-   "text": "If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe ",
-   "topics": [
-    "Россия / Украина",
-    "Доллар / долг / бюджет"
-   ]
-  },
-  {
    "t": "2026-12-07T18:42:19+00:00",
    "text": "Isn’t it ironic that Congress is willing to give unlimited amounts of money, munitions, an",
    "topics": [
@@ -209,10 +201,17 @@
     "Доллар / долг / бюджет",
     "Экономика"
    ]
+  },
+  {
+   "t": "2026-12-09T23:58:10+00:00",
+   "text": "We’re in the process of winning the war with Iran and the Democrats are demanding that we ",
+   "topics": [
+    "Геополитика / война",
+    "Ближний Восток"
+   ]
   }
  ],
  "truth_seen": [
-  "117626544494395657",
   "117628158994757478",
   "117628855811516036",
   "117628858669518545",
@@ -511,6 +510,7 @@
   "117756654138058377",
   "117756659671648986",
   "117757578140233634",
-  "117758446023682177"
+  "117758446023682177",
+  "117759062229698118"
  ]
 }
