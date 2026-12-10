@@ -148,13 +148,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-08T10:51:37+00:00",
-   "text": "Obama huddled with top aides over ‘Crossfire Hurricane’ effort to tie Trump to Russia: was",
-   "topics": [
-    "Россия / Украина"
-   ]
-  },
-  {
    "t": "2026-12-08T11:30:22+00:00",
    "text": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to “a Tra",
    "topics": [
@@ -225,10 +218,18 @@
     "Геополитика / война",
     "Ближний Восток"
    ]
+  },
+  {
+   "t": "2026-12-10T19:12:15+00:00",
+   "text": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Do",
+   "topics": [
+    "ФРС / ставки",
+    "Фондовый рынок",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117634065135557984",
   "117634741427255539",
   "117636323928351024",
   "117643309018807985",
@@ -527,6 +528,7 @@
   "117761710021165508",
   "117761711368547254",
   "117761712131254919",
-  "117761713045815695"
+  "117761713045815695",
+  "117763600257404139"
  ]
 }
