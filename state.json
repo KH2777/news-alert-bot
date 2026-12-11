@@ -149,14 +149,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-08T12:04:58+00:00",
-   "text": "The Ballroom that is being built at the White House is a contribution to the United States",
-   "topics": [
-    "Китай",
-    "Доллар / долг / бюджет"
-   ]
-  },
-  {
    "t": "2026-12-08T20:07:33+00:00",
    "text": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous re",
    "topics": [
@@ -228,10 +220,17 @@
    "topics": [
     "Фондовый рынок"
    ]
+  },
+  {
+   "t": "2026-12-11T17:04:58+00:00",
+   "text": "I had a very productive conversation with President Vladimir Putin, of Russia, during whic",
+   "topics": [
+    "Геополитика / война",
+    "Россия / Украина"
+   ]
   }
  ],
  "truth_seen": [
-  "117636323928351024",
   "117643309018807985",
   "117643321603149165",
   "117643326029884580",
@@ -530,6 +529,7 @@
   "117761712131254919",
   "117761713045815695",
   "117763600257404139",
-  "117764851076599104"
+  "117764851076599104",
+  "117768762071386597"
  ]
 }
