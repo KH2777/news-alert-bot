@@ -148,13 +148,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-08T11:30:22+00:00",
-   "text": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to “a Tra",
-   "topics": [
-    "Отрасли"
-   ]
-  },
-  {
    "t": "2026-12-08T12:04:58+00:00",
    "text": "The Ballroom that is being built at the White House is a contribution to the United States",
    "topics": [
@@ -227,10 +220,16 @@
     "Фондовый рынок",
     "Доллар / долг / бюджет"
    ]
+  },
+  {
+   "t": "2026-12-11T00:30:21+00:00",
+   "text": "THE FED IS KILLING THE MARKET!!! President DJT",
+   "topics": [
+    "Фондовый рынок"
+   ]
   }
  ],
  "truth_seen": [
-  "117634741427255539",
   "117636323928351024",
   "117643309018807985",
   "117643321603149165",
@@ -529,6 +528,7 @@
   "117761711368547254",
   "117761712131254919",
   "117761713045815695",
-  "117763600257404139"
+  "117763600257404139",
+  "117764851076599104"
  ]
 }
