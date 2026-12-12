@@ -143,14 +143,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-09T13:47:10+00:00",
-   "text": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to rep",
-   "topics": [
-    "Геополитика / война",
-    "Экономика"
-   ]
-  },
-  {
    "t": "2026-12-09T21:21:28+00:00",
    "text": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy ",
    "topics": [
@@ -221,10 +213,16 @@
    "topics": [
     "Китай"
    ]
+  },
+  {
+   "t": "2026-12-12T18:38:23+00:00",
+   "text": "Does anybody really think that the 12-year-old “child” that killed the Chinese chef, Jacky",
+   "topics": [
+    "Китай"
+   ]
   }
  ],
  "truth_seen": [
-  "117643329378079202",
   "117643332452280177",
   "117643349114592716",
   "117643351461768522",
@@ -523,6 +521,7 @@
   "117769559060346854",
   "117774056736029949",
   "117774058079764319",
-  "117774762274554751"
+  "117774762274554751",
+  "117774791707247913"
  ]
 }
