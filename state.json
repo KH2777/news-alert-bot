@@ -143,22 +143,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-08T20:07:33+00:00",
-   "text": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous re",
-   "topics": [
-    "Геополитика / война"
-   ]
-  },
-  {
-   "t": "2026-12-09T00:26:15+00:00",
-   "text": "To Members of the Federal Reserve Board:\nThese Numbers are not sustainable for the United ",
-   "topics": [
-    "ФРС / ставки",
-    "Доллар / долг / бюджет",
-    "Экономика"
-   ]
-  },
-  {
    "t": "2026-12-09T13:45:46+00:00",
    "text": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent th",
    "topics": [
@@ -222,11 +206,25 @@
     "Геополитика / война",
     "Россия / Украина"
    ]
+  },
+  {
+   "t": "2026-12-12T15:31:28+00:00",
+   "text": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent th",
+   "topics": [
+    "Геополитика / война",
+    "Экономика"
+   ]
+  },
+  {
+   "t": "2026-12-12T15:31:49+00:00",
+   "text": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to rep",
+   "topics": [
+    "Геополитика / война",
+    "Экономика"
+   ]
   }
  ],
  "truth_seen": [
-  "117643321603149165",
-  "117643326029884580",
   "117643327249820348",
   "117643329378079202",
   "117643332452280177",
@@ -524,6 +522,8 @@
   "117763600257404139",
   "117764851076599104",
   "117768762071386597",
-  "117769559060346854"
+  "117769559060346854",
+  "117774056736029949",
+  "117774058079764319"
  ]
 }
