@@ -144,15 +144,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-09T21:21:28+00:00",
-   "text": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy ",
-   "topics": [
-    "ФРС / ставки",
-    "Доллар / долг / бюджет",
-    "Экономика"
-   ]
-  },
-  {
    "t": "2026-12-09T23:58:10+00:00",
    "text": "We’re in the process of winning the war with Iran and the Democrats are demanding that we ",
    "topics": [
@@ -221,10 +212,17 @@
    "topics": [
     "Китай"
    ]
+  },
+  {
+   "t": "2026-12-12T19:26:02+00:00",
+   "text": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Stron",
+   "topics": [
+    "Экономика",
+    "Указы / заявления"
+   ]
   }
  ],
  "truth_seen": [
-  "117643332452280177",
   "117643349114592716",
   "117643351461768522",
   "117643385705539849",
@@ -523,6 +521,7 @@
   "117774056736029949",
   "117774058079764319",
   "117774762274554751",
-  "117774791707247913"
+  "117774791707247913",
+  "117774979047142021"
  ]
 }
