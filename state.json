@@ -141,14 +141,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-09T23:58:10+00:00",
-   "text": "We’re in the process of winning the war with Iran and the Democrats are demanding that we ",
-   "topics": [
-    "Геополитика / война",
-    "Ближний Восток"
-   ]
-  },
-  {
    "t": "2026-12-10T11:12:19+00:00",
    "text": "RT @realDonaldTrumpWe’re in the process of winning the war with Iran and the Democrats are",
    "topics": [
@@ -217,11 +209,16 @@
     "Экономика",
     "Указы / заявления"
    ]
+  },
+  {
+   "t": "2026-12-13T17:41:25+00:00",
+   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053President Xi ",
+   "topics": [
+    "Китай"
+   ]
   }
  ],
  "truth_seen": [
-  "117645160100928884",
-  "117645411680534943",
   "117645420344120290",
   "117645423615781506",
   "117645424343773351",
@@ -519,6 +516,8 @@
   "117776436242262379",
   "117776788377315874",
   "117776886329375484",
-  "117780218094948893"
+  "117780218094948893",
+  "117780226243630053",
+  "117780230026294345"
  ]
 }
