@@ -171,13 +171,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-11T00:30:21+00:00",
-   "text": "THE FED IS KILLING THE MARKET!!! President DJT",
-   "topics": [
-    "Фондовый рынок"
-   ]
-  },
-  {
    "t": "2026-12-11T17:04:58+00:00",
    "text": "I had a very productive conversation with President Vladimir Putin, of Russia, during whic",
    "topics": [
@@ -245,10 +238,17 @@
     "Геополитика / война",
     "Россия / Украина"
    ]
+  },
+  {
+   "t": "2026-12-16T23:49:13+00:00",
+   "text": "The Historic White House Accord on Super Intelligence, which was signed by me and the lead",
+   "topics": [
+    "Отрасли",
+    "Указы / заявления"
+   ]
   }
  ],
  "truth_seen": [
-  "117656259745216288",
   "117656263017481361",
   "117656274545828016",
   "117656275120393279",
@@ -547,6 +547,7 @@
   "117798605415313916",
   "117798612861816816",
   "117798650705900310",
-  "117798654165952652"
+  "117798654165952652",
+  "117798663181191821"
  ]
 }
