@@ -176,14 +176,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-12T15:31:49+00:00",
-   "text": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to rep",
-   "topics": [
-    "Геополитика / война",
-    "Экономика"
-   ]
-  },
-  {
    "t": "2026-12-12T18:30:54+00:00",
    "text": "It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murde",
    "topics": [
@@ -249,11 +241,17 @@
    "topics": [
     "Отрасли"
    ]
+  },
+  {
+   "t": "2026-12-17T12:27:25+00:00",
+   "text": "RT @repjasonsmithWhen President Trump left office in 2020, we had a $5 BILLION agricultura",
+   "topics": [
+    "Тарифы / торговля",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117656294383228330",
-  "117656295131182320",
   "117656295928794463",
   "117656298974532240",
   "117656324288082630",
@@ -551,6 +549,8 @@
   "117801589170955206",
   "117801590145855627",
   "117801595023436731",
-  "117801595875642153"
+  "117801595875642153",
+  "117801642820392841",
+  "117801644577985907"
  ]
 }
