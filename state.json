@@ -173,13 +173,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-12T18:38:23+00:00",
-   "text": "Does anybody really think that the 12-year-old “child” that killed the Chinese chef, Jacky",
-   "topics": [
-    "Китай"
-   ]
-  },
-  {
    "t": "2026-12-12T19:26:02+00:00",
    "text": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Stron",
    "topics": [
@@ -246,14 +239,16 @@
    "topics": [
     "Экономика"
    ]
+  },
+  {
+   "t": "2026-12-18T12:09:55+00:00",
+   "text": "Canada wanted Biden help to crush COVID trucker protest and cut off US donations, CIA memo",
+   "topics": [
+    "Страны-партнёры"
+   ]
   }
  ],
  "truth_seen": [
-  "117656327930980615",
-  "117656329913987960",
-  "117656337257908536",
-  "117656406017755686",
-  "117656406621477435",
   "117656408396549336",
   "117656423495679817",
   "117656425124721382",
@@ -548,6 +543,11 @@
   "117801644577985907",
   "117801846129232633",
   "117802259126737635",
-  "117803559984172364"
+  "117803559984172364",
+  "117807237543506870",
+  "117807238021969933",
+  "117807238557070350",
+  "117807239310318457",
+  "117807239709781012"
  ]
 }
