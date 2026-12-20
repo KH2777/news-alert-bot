@@ -136,14 +136,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-16T23:46:55+00:00",
-   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310Today was a b",
-   "topics": [
-    "Геополитика / война",
-    "Россия / Украина"
-   ]
-  },
-  {
    "t": "2026-12-16T23:49:13+00:00",
    "text": "The Historic White House Accord on Super Intelligence, which was signed by me and the lead",
    "topics": [
@@ -207,10 +199,18 @@
    "topics": [
     "Тарифы / торговля"
    ]
+  },
+  {
+   "t": "2026-12-20T21:58:39+00:00",
+   "text": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks ha",
+   "topics": [
+    "Геополитика / война",
+    "Доллар / долг / бюджет",
+    "Отрасли"
+   ]
   }
  ],
  "truth_seen": [
-  "117660725477492021",
   "117660771450282590",
   "117660772187019609",
   "117661238591305263",
@@ -509,6 +509,7 @@
   "117820379050979916",
   "117820717798806306",
   "117820720338818314",
-  "117820795365358354"
+  "117820795365358354",
+  "117820877690251852"
  ]
 }
