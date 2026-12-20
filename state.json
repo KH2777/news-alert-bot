@@ -136,13 +136,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-13T17:41:25+00:00",
-   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053President Xi ",
-   "topics": [
-    "Китай"
-   ]
-  },
-  {
    "t": "2026-12-13T22:14:07+00:00",
    "text": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Stron",
    "topics": [
@@ -208,11 +201,16 @@
    "topics": [
     "Россия / Украина"
    ]
+  },
+  {
+   "t": "2026-12-20T21:18:00+00:00",
+   "text": "I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who",
+   "topics": [
+    "Указы / заявления"
+   ]
   }
  ],
  "truth_seen": [
-  "117660722020393630",
-  "117660723274437760",
   "117660724070925141",
   "117660725477492021",
   "117660771450282590",
@@ -510,6 +508,8 @@
   "117820022867641190",
   "117820275762561847",
   "117820317471515039",
-  "117820379050979916"
+  "117820379050979916",
+  "117820717798806306",
+  "117820720338818314"
  ]
 }
