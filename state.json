@@ -136,14 +136,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-13T22:14:07+00:00",
-   "text": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Stron",
-   "topics": [
-    "Экономика",
-    "Указы / заявления"
-   ]
-  },
-  {
    "t": "2026-12-16T23:46:55+00:00",
    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310Today was a b",
    "topics": [
@@ -208,10 +200,16 @@
    "topics": [
     "Указы / заявления"
    ]
+  },
+  {
+   "t": "2026-12-20T21:37:43+00:00",
+   "text": "Tariffs are bringing Companies from around the World back into the United States! Presiden",
+   "topics": [
+    "Тарифы / торговля"
+   ]
   }
  ],
  "truth_seen": [
-  "117660724070925141",
   "117660725477492021",
   "117660771450282590",
   "117660772187019609",
@@ -510,6 +508,7 @@
   "117820317471515039",
   "117820379050979916",
   "117820717798806306",
-  "117820720338818314"
+  "117820720338818314",
+  "117820795365358354"
  ]
 }
