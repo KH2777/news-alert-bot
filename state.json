@@ -136,14 +136,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-16T23:49:13+00:00",
-   "text": "The Historic White House Accord on Super Intelligence, which was signed by me and the lead",
-   "topics": [
-    "Отрасли",
-    "Указы / заявления"
-   ]
-  },
-  {
    "t": "2026-12-17T12:12:17+00:00",
    "text": "apps.apple.com/us/app/trump-ac\nView image",
    "topics": [
@@ -208,10 +200,16 @@
     "Доллар / долг / бюджет",
     "Отрасли"
    ]
+  },
+  {
+   "t": "2026-12-21T02:46:29+00:00",
+   "text": "RT @realDonaldTrumpI am pleased to announce that, as of this moment, every Senator and Con",
+   "topics": [
+    "Указы / заявления"
+   ]
   }
  ],
  "truth_seen": [
-  "117661248657891612",
   "117661447235607485",
   "117662086130550876",
   "117662138213122537",
@@ -510,6 +508,7 @@
   "117821240624064266",
   "117821237654943339",
   "117821266067331382",
-  "117821924544264925"
+  "117821924544264925",
+  "117822009452750284"
  ]
 }
