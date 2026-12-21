@@ -138,21 +138,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-17T12:12:28+00:00",
-   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117801585072993111\nView image\nQ",
-   "topics": [
-    "Отрасли"
-   ]
-  },
-  {
-   "t": "2026-12-17T12:27:25+00:00",
-   "text": "RT @repjasonsmithWhen President Trump left office in 2020, we had a $5 BILLION agricultura",
-   "topics": [
-    "Тарифы / торговля",
-    "Доллар / долг / бюджет"
-   ]
-  },
-  {
    "t": "2026-12-17T15:03:43+00:00",
    "text": "The Epstein Bill, which I had to veto in order to protect our system of Government and Jus",
    "topics": [
@@ -209,12 +194,25 @@
    "topics": [
     "Китай"
    ]
+  },
+  {
+   "t": "2026-12-21T04:40:20+00:00",
+   "text": "Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effective U.S. b",
+   "topics": [
+    "Нефть / энергетика",
+    "Геополитика / война",
+    "Ближний Восток"
+   ]
+  },
+  {
+   "t": "2026-12-21T04:40:48+00:00",
+   "text": "Mainstream media ignores positive Trump economic indicators in jobs, spending and income d",
+   "topics": [
+    "Экономика"
+   ]
   }
  ],
  "truth_seen": [
-  "117663497310955803",
-  "117664020137490731",
-  "117664023227213831",
   "117665528575591688",
   "117665529427047942",
   "117666141823845971",
@@ -511,6 +509,9 @@
   "117822321112677709",
   "117822322719753464",
   "117822324235940751",
-  "117822439769661172"
+  "117822439769661172",
+  "117822457137348739",
+  "117822458981289735",
+  "117822460733753300"
  ]
 }
