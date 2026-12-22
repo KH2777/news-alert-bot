@@ -139,13 +139,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-19T20:54:33+00:00",
-   "text": "The White House Government Transparency Task Force continues to uncover stunning evidence ",
-   "topics": [
-    "Россия / Украина"
-   ]
-  },
-  {
    "t": "2026-12-20T21:18:00+00:00",
    "text": "I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who",
    "topics": [
@@ -213,10 +206,16 @@
     "Геополитика / война",
     "Ближний Восток"
    ]
+  },
+  {
+   "t": "2026-12-22T13:23:10+00:00",
+   "text": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to",
+   "topics": [
+    "Китай"
+   ]
   }
  ],
  "truth_seen": [
-  "117672619106081295",
   "117672641177788145",
   "117672947522305995",
   "117674361089057724",
@@ -515,6 +514,7 @@
   "117826653862075043",
   "117826654274534270",
   "117826654720945523",
-  "117826655702262998"
+  "117826655702262998",
+  "117830175303891571"
  ]
 }
