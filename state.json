@@ -138,13 +138,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-20T21:18:00+00:00",
-   "text": "I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who",
-   "topics": [
-    "Указы / заявления"
-   ]
-  },
-  {
    "t": "2026-12-20T21:37:43+00:00",
    "text": "Tariffs are bringing Companies from around the World back into the United States! Presiden",
    "topics": [
@@ -212,10 +205,18 @@
    "topics": [
     "Китай"
    ]
+  },
+  {
+   "t": "2026-12-22T17:31:03+00:00",
+   "text": "The New York Times wrote another article trying to disparage my many Victories like Greenl",
+   "topics": [
+    "Геополитика / война",
+    "Россия / Украина",
+    "Ближний Восток"
+   ]
   }
  ],
  "truth_seen": [
-  "117672947522305995",
   "117674361089057724",
   "117674361691359583",
   "117674363024208708",
@@ -514,6 +515,7 @@
   "117826654720945523",
   "117826655702262998",
   "117830175303891571",
-  "117830967571222140"
+  "117830967571222140",
+  "117831150056298432"
  ]
 }
