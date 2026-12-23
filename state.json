@@ -142,15 +142,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-20T21:58:39+00:00",
-   "text": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks ha",
-   "topics": [
-    "Геополитика / война",
-    "Доллар / долг / бюджет",
-    "Отрасли"
-   ]
-  },
-  {
    "t": "2026-12-21T02:46:29+00:00",
    "text": "RT @realDonaldTrumpI am pleased to announce that, as of this moment, every Senator and Con",
    "topics": [
@@ -218,10 +209,17 @@
    "topics": [
     "Указы / заявления"
    ]
+  },
+  {
+   "t": "2026-12-23T23:33:26+00:00",
+   "text": "The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my req",
+   "topics": [
+    "Геополитика / война",
+    "Россия / Украина"
+   ]
   }
  ],
  "truth_seen": [
-  "117690155922500797",
   "117690164600327623",
   "117690171006114379",
   "117690635385743966",
@@ -520,6 +518,7 @@
   "117833620075418259",
   "117833623529019707",
   "117836079496892874",
-  "117837976506616897"
+  "117837976506616897",
+  "117838237324657769"
  ]
 }
