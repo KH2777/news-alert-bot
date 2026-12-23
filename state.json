@@ -139,13 +139,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-20T21:37:43+00:00",
-   "text": "Tariffs are bringing Companies from around the World back into the United States! Presiden",
-   "topics": [
-    "Тарифы / торговля"
-   ]
-  },
-  {
    "t": "2026-12-20T21:58:39+00:00",
    "text": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks ha",
    "topics": [
@@ -215,10 +208,16 @@
     "Россия / Украина",
     "Ближний Восток"
    ]
+  },
+  {
+   "t": "2026-12-23T03:26:14+00:00",
+   "text": "I am pleased to announce that Jarrod Agen will serve as the White House Communications Dir",
+   "topics": [
+    "Указы / заявления"
+   ]
   }
  ],
  "truth_seen": [
-  "117674361691359583",
   "117674363024208708",
   "117674380753944672",
   "117677755116150581",
@@ -517,6 +516,7 @@
   "117830175303891571",
   "117830967571222140",
   "117831150056298432",
-  "117832842515250045"
+  "117832842515250045",
+  "117833490386272386"
  ]
 }
