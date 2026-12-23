@@ -142,13 +142,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-21T02:46:29+00:00",
-   "text": "RT @realDonaldTrumpI am pleased to announce that, as of this moment, every Senator and Con",
-   "topics": [
-    "Указы / заявления"
-   ]
-  },
-  {
    "t": "2026-12-21T04:06:32+00:00",
    "text": "Spy agency watchdog makes three ‘urgent concern’ referrals, including China election inter",
    "topics": [
@@ -217,10 +210,18 @@
     "Геополитика / война",
     "Россия / Украина"
    ]
+  },
+  {
+   "t": "2026-12-23T23:35:59+00:00",
+   "text": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate ",
+   "topics": [
+    "ФРС / ставки",
+    "Китай",
+    "Доллар / долг / бюджет"
+   ]
   }
  ],
  "truth_seen": [
-  "117690164600327623",
   "117690171006114379",
   "117690635385743966",
   "117690636694612578",
@@ -519,6 +520,7 @@
   "117833623529019707",
   "117836079496892874",
   "117837976506616897",
-  "117838237324657769"
+  "117838237324657769",
+  "117838247318597289"
  ]
 }
