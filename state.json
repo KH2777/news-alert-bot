@@ -123,13 +123,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-21T04:40:48+00:00",
-   "text": "Mainstream media ignores positive Trump economic indicators in jobs, spending and income d",
-   "topics": [
-    "Экономика"
-   ]
-  },
-  {
    "t": "2026-12-21T14:30:45+00:00",
    "text": "Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have ju",
    "topics": [
@@ -198,11 +191,16 @@
    "topics": [
     "Россия / Украина"
    ]
+  },
+  {
+   "t": "2026-12-25T17:09:27+00:00",
+   "text": "Fed’s Warsh may not be able to avoid the Cook case much longer: cnbc.com/2026/12/13/lisa-c",
+   "topics": [
+    "ФРС / ставки"
+   ]
   }
  ],
  "truth_seen": [
-  "117694512456318511",
-  "117694513456592425",
   "117694516326406752",
   "117694939618513531",
   "117695614932536229",
@@ -500,6 +498,8 @@
   "117844033745177599",
   "117846600589294507",
   "117847312579250729",
-  "117847642946250770"
+  "117847642946250770",
+  "117848048572416243",
+  "117848052057978910"
  ]
 }
