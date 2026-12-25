@@ -128,15 +128,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-21T04:40:20+00:00",
-   "text": "Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effective U.S. b",
-   "topics": [
-    "Нефть / энергетика",
-    "Геополитика / война",
-    "Ближний Восток"
-   ]
-  },
-  {
    "t": "2026-12-21T04:40:48+00:00",
    "text": "Mainstream media ignores positive Trump economic indicators in jobs, spending and income d",
    "topics": [
@@ -205,10 +196,16 @@
    "topics": [
     "Тарифы / торговля"
    ]
+  },
+  {
+   "t": "2026-12-25T11:00:20+00:00",
+   "text": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: abcnews.com/International/witk",
+   "topics": [
+    "Россия / Украина"
+   ]
   }
  ],
  "truth_seen": [
-  "117694509901988603",
   "117694511154957605",
   "117694511762025684",
   "117694512456318511",
@@ -507,6 +504,7 @@
   "117838297741606497",
   "117838652978167684",
   "117841189766628822",
-  "117844033745177599"
+  "117844033745177599",
+  "117846600589294507"
  ]
 }
