@@ -94,22 +94,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-22T13:23:10+00:00",
-   "text": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to",
-   "topics": [
-    "Китай"
-   ]
-  },
-  {
-   "t": "2026-12-22T17:31:03+00:00",
-   "text": "The New York Times wrote another article trying to disparage my many Victories like Greenl",
-   "topics": [
-    "Геополитика / война",
-    "Россия / Украина",
-    "Ближний Восток"
-   ]
-  },
-  {
    "t": "2026-12-23T03:26:14+00:00",
    "text": "I am pleased to announce that Jarrod Agen will serve as the White House Communications Dir",
    "topics": [
@@ -168,11 +152,27 @@
     "Геополитика / война",
     "Ближний Восток"
    ]
+  },
+  {
+   "t": "2026-12-27T21:25:58+00:00",
+   "text": "Interest Expense is our Number One cost, higher than the Military, or anything else! With ",
+   "topics": [
+    "ФРС / ставки",
+    "Китай",
+    "Геополитика / война"
+   ]
+  },
+  {
+   "t": "2026-12-27T21:26:13+00:00",
+   "text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not nec",
+   "topics": [
+    "Тарифы / торговля",
+    "Китай",
+    "Отрасли"
+   ]
   }
  ],
  "truth_seen": [
-  "117702463496782898",
-  "117702573890047408",
   "117702575181583112",
   "117703181722852617",
   "117703231401820060",
@@ -470,6 +470,8 @@
   "117859348987577600",
   "117859658060474633",
   "117859999398720037",
-  "117859999775928727"
+  "117859999775928727",
+  "117860385300539003",
+  "117860386332225859"
  ]
 }
