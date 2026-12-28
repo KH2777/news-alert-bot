@@ -87,14 +87,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-23T23:33:26+00:00",
-   "text": "The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my req",
-   "topics": [
-    "Геополитика / война",
-    "Россия / Украина"
-   ]
-  },
-  {
    "t": "2026-12-23T23:35:59+00:00",
    "text": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate ",
    "topics": [
@@ -163,10 +155,16 @@
    "topics": [
     "Экономика"
    ]
+  },
+  {
+   "t": "2026-12-28T07:08:03+00:00",
+   "text": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES\nAt my direction, the United States Mil",
+   "topics": [
+    "Геополитика / война"
+   ]
   }
  ],
  "truth_seen": [
-  "117719512711697655",
   "117722448781336010",
   "117722534629698996",
   "117723302346950955",
@@ -465,6 +463,7 @@
   "117862667677288296",
   "117862669125940957",
   "117862669715462754",
-  "117862670278092375"
+  "117862670278092375",
+  "117862674195337436"
  ]
 }
