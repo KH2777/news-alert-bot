@@ -92,15 +92,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-23T23:35:59+00:00",
-   "text": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate ",
-   "topics": [
-    "ФРС / ставки",
-    "Китай",
-    "Доллар / долг / бюджет"
-   ]
-  },
-  {
    "t": "2026-12-25T00:07:33+00:00",
    "text": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will m",
    "topics": [
@@ -167,10 +158,18 @@
    "topics": [
     "Геополитика / война"
    ]
+  },
+  {
+   "t": "2026-12-28T18:23:45+00:00",
+   "text": "The attack on Cuba was very popular within the United States, especially among the Hispani",
+   "topics": [
+    "Нефть / энергетика",
+    "Геополитика / война",
+    "Россия / Украина"
+   ]
   }
  ],
  "truth_seen": [
-  "117723302346950955",
   "117723816229184111",
   "117724883736686390",
   "117725087987048250",
@@ -469,6 +468,7 @@
   "117862670278092375",
   "117862674195337436",
   "117864172960691863",
-  "117864767166802159"
+  "117864767166802159",
+  "117865331131693890"
  ]
 }
