@@ -94,13 +94,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-25T11:00:20+00:00",
-   "text": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: abcnews.com/International/witk",
-   "topics": [
-    "Россия / Украина"
-   ]
-  },
-  {
    "t": "2026-12-25T17:09:27+00:00",
    "text": "Fed’s Warsh may not be able to avoid the Cook case much longer: cnbc.com/2026/12/13/lisa-c",
    "topics": [
@@ -170,10 +163,18 @@
     "Геополитика / война",
     "Россия / Украина"
    ]
+  },
+  {
+   "t": "2026-12-29T14:27:30+00:00",
+   "text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indee",
+   "topics": [
+    "Нефть / энергетика",
+    "Геополитика / война",
+    "Ближний Восток"
+   ]
   }
  ],
  "truth_seen": [
-  "117725123394366779",
   "117725309521373392",
   "117725310501811885",
   "117725439579463025",
@@ -472,6 +473,7 @@
   "117866982208571279",
   "117869486558353463",
   "117869487473543002",
-  "117870040941951467"
+  "117870040941951467",
+  "117870064469828702"
  ]
 }
