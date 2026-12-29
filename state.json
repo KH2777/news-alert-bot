@@ -94,13 +94,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-25T00:07:33+00:00",
-   "text": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will m",
-   "topics": [
-    "Тарифы / торговля"
-   ]
-  },
-  {
    "t": "2026-12-25T11:00:20+00:00",
    "text": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: abcnews.com/International/witk",
    "topics": [
@@ -169,10 +162,17 @@
     "Геополитика / война",
     "Россия / Украина"
    ]
+  },
+  {
+   "t": "2026-12-29T14:21:31+00:00",
+   "text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi ",
+   "topics": [
+    "Геополитика / война",
+    "Россия / Украина"
+   ]
   }
  ],
  "truth_seen": [
-  "117725122468763981",
   "117725123394366779",
   "117725309521373392",
   "117725310501811885",
@@ -471,6 +471,7 @@
   "117866137126861663",
   "117866982208571279",
   "117869486558353463",
-  "117869487473543002"
+  "117869487473543002",
+  "117870040941951467"
  ]
 }
