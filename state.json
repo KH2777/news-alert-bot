@@ -95,13 +95,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-25T17:09:27+00:00",
-   "text": "Fed’s Warsh may not be able to avoid the Cook case much longer: cnbc.com/2026/12/13/lisa-c",
-   "topics": [
-    "ФРС / ставки"
-   ]
-  },
-  {
    "t": "2026-12-27T17:02:25+00:00",
    "text": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country",
    "topics": [
@@ -173,10 +166,17 @@
     "Геополитика / война",
     "Ближний Восток"
    ]
+  },
+  {
+   "t": "2026-12-30T13:49:53+00:00",
+   "text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He ha",
+   "topics": [
+    "Геополитика / война",
+    "Россия / Украина"
+   ]
   }
  ],
  "truth_seen": [
-  "117727820817813779",
   "117727821553968595",
   "117727822070978218",
   "117727822354142681",
@@ -475,6 +475,7 @@
   "117871228995453942",
   "117871799739142256",
   "117873332616341920",
-  "117873334808007853"
+  "117873334808007853",
+  "117875578860643972"
  ]
 }
