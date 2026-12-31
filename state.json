@@ -91,13 +91,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-27T17:02:25+00:00",
-   "text": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country",
-   "topics": [
-    "Указы / заявления"
-   ]
-  },
-  {
    "t": "2026-12-27T18:21:01+00:00",
    "text": "Iran says that their Nuclear Activity is “stronger than before.” What is that all about? P",
    "topics": [
@@ -170,11 +163,18 @@
     "Геополитика / война",
     "Россия / Украина"
    ]
+  },
+  {
+   "t": "2026-12-31T19:19:24+00:00",
+   "text": "The story about me receiving “graphic war pornography” of people and soldiers being vapori",
+   "topics": [
+    "Геополитика / война",
+    "Ближний Восток",
+    "Страны-партнёры"
+   ]
   }
  ],
  "truth_seen": [
-  "117729724166609233",
-  "117729725990745132",
   "117731380684105690",
   "117731648885154683",
   "117731767306603958",
@@ -472,6 +472,8 @@
   "117878662018538215",
   "117881302998171390",
   "117882336072961049",
-  "117882337545287492"
+  "117882337545287492",
+  "117882535897213269",
+  "117882536901441330"
  ]
 }
