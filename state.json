@@ -91,14 +91,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-27T18:21:01+00:00",
-   "text": "Iran says that their Nuclear Activity is “stronger than before.” What is that all about? P",
-   "topics": [
-    "Геополитика / война",
-    "Ближний Восток"
-   ]
-  },
-  {
    "t": "2026-12-27T21:25:58+00:00",
    "text": "Interest Expense is our Number One cost, higher than the Military, or anything else! With ",
    "topics": [
@@ -172,10 +164,16 @@
     "Ближний Восток",
     "Страны-партнёры"
    ]
+  },
+  {
+   "t": "2026-12-31T21:05:58+00:00",
+   "text": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, wh",
+   "topics": [
+    "Указы / заявления"
+   ]
   }
  ],
  "truth_seen": [
-  "117731380684105690",
   "117731648885154683",
   "117731767306603958",
   "117734631197358331",
@@ -474,6 +472,7 @@
   "117882336072961049",
   "117882337545287492",
   "117882535897213269",
-  "117882536901441330"
+  "117882536901441330",
+  "117882955905792965"
  ]
 }
