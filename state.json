@@ -89,15 +89,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-27T21:25:58+00:00",
-   "text": "Interest Expense is our Number One cost, higher than the Military, or anything else! With ",
-   "topics": [
-    "ФРС / ставки",
-    "Китай",
-    "Геополитика / война"
-   ]
-  },
-  {
    "t": "2026-12-27T21:26:13+00:00",
    "text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not nec",
    "topics": [
@@ -169,10 +160,18 @@
    "topics": [
     "Указы / заявления"
    ]
+  },
+  {
+   "t": "2027-01-01T23:17:08+00:00",
+   "text": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA\nThis evening, ",
+   "topics": [
+    "Нефть / энергетика",
+    "Геополитика / война",
+    "Ближний Восток"
+   ]
   }
  ],
  "truth_seen": [
-  "117735731412880054",
   "117735732605160420",
   "117735733257624851",
   "117735737982099054",
@@ -471,6 +470,7 @@
   "117884249988458670",
   "117887045851457218",
   "117888015452800530",
-  "117888492347828514"
+  "117888492347828514",
+  "117889134011222781"
  ]
 }
