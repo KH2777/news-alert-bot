@@ -89,15 +89,6 @@
  "truth_init": true,
  "truth_recent": [
   {
-   "t": "2026-12-27T21:26:13+00:00",
-   "text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not nec",
-   "topics": [
-    "Тарифы / торговля",
-    "Китай",
-    "Отрасли"
-   ]
-  },
-  {
    "t": "2026-12-28T05:30:49+00:00",
    "text": "White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records: newsmax.com/",
    "topics": [
@@ -169,10 +160,17 @@
     "Геополитика / война",
     "Ближний Восток"
    ]
+  },
+  {
+   "t": "2027-01-02T01:23:54+00:00",
+   "text": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman ",
+   "topics": [
+    "Геополитика / война",
+    "Ближний Восток"
+   ]
   }
  ],
  "truth_seen": [
-  "117735732605160420",
   "117735733257624851",
   "117735737982099054",
   "117735742853917269",
@@ -471,6 +469,7 @@
   "117887045851457218",
   "117888015452800530",
   "117888492347828514",
-  "117889134011222781"
+  "117889134011222781",
+  "117889632457081462"
  ]
 }
